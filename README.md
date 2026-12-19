@@ -6,6 +6,9 @@ In this project, we will focus on the hands-on implementation of the learnings t
 
 <br>
 
+[!IMPORTANT]
+Collaborators: Direct pushes to feature, dev, and main are restricted—please read the [Collaboration & Branch Workflow Guide](/readme-collaborators-rules.md) before submitting changes.
+
 ## Learning Objectives :notebook:
 
 By the end of this project, you will: 
