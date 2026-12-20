@@ -70,3 +70,5 @@ git push -u origin alex-task-name
 * **`error: cannot lock ref 'refs/heads/feature/...'`**
   * **Cause:** You tried to create a branch starting with `feature/`.
   * **Fix:** Rename your branch to follow the `firstname-task-name` format (`git branch -m alex-task-name`).
+
+---
